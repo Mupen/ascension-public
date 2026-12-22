@@ -1,0 +1,31 @@
+{
+  "id": "ascension",
+  "title": "Ascension",
+  "description": "Character sheet preview for Ascension.",
+  "version": "0.1.1",
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "ascension.mjs"
+  ],
+  "styles": [
+    "sheet.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {}
+    }
+  },
+  "url": "https://github.com/Mupen/ascension-public",
+  "manifest": "https://github.com/Mupen/ascension-public/releases/latest/download/system.json",
+  "download": "https://github.com/Mupen/ascension-public/releases/download/v0.1.1/ascension.zip"
+}
