@@ -2,9 +2,10 @@
   "id": "ascension",
   "title": "Ascension",
   "description": "Character sheet preview for Ascension.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "compatibility": {
     "minimum": "14",
+    "verified": "14.370",
     "maximum": "14"
   },
   "esmodules": [
@@ -27,5 +28,5 @@
   },
   "url": "https://github.com/Mupen/ascension-public",
   "manifest": "https://github.com/Mupen/ascension-public/releases/latest/download/system.json",
-  "download": "https://github.com/Mupen/ascension-public/releases/download/v0.1.1/ascension.zip"
+  "download": "https://github.com/Mupen/ascension-public/releases/download/v0.1.2/ascension.zip"
 }
